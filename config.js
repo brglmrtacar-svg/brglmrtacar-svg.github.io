@@ -1,0 +1,2 @@
+export const firebaseConfig = {"projectId": "birgul-notlar", "appId": "1:859566875979:web:0ae159de719fd6553bb4ce", "apiKey": "AIzaSyAL-3aQr3TbtBfhJrtf22N5sEvHeiDOXgI", "authDomain": "birgul-notlar.firebaseapp.com", "databaseURL": "https://birgul-notlar-default-rtdb.europe-west1.firebasedatabase.app", "storageBucket": "birgul-notlar.firebasestorage.app", "messagingSenderId": "859566875979"};
+export const adminEmail = "brgl.mrtacar@gmail.com";
